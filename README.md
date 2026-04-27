@@ -1,5 +1,8 @@
 # Transaction App
 
+![Uploading peek_25.gif…]()
+
+
 A TypeScript monorepo with a React frontend and an Express backend for submitting and viewing monetary transactions.
 
 ## Stack
